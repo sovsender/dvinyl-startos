@@ -79,7 +79,7 @@ One web interface serves the whole application, including its installable phone 
 | --------- | ---- | ---- | ---- | -------- |
 | Web UI    | `ui` | ui   | 3099 | HTTP     |
 
-DVinyl listens on all addresses, IPv4 and IPv6. It runs with `PROD=true`: its session and sign-in cookies are marked Secure and it trusts the StartOS proxy's forwarded headers. Signing in therefore needs an HTTPS address; over a plain `http://` address the cookies are not stored and every sign-in returns to the login page.
+DVinyl listens on all addresses, IPv4 and IPv6. It runs with `PROD=true`: its session and sign-in cookies are marked Secure and it trusts the StartOS proxy's forwarded headers. Signing in therefore needs an HTTPS address. StartOS opens no plain `http://` LAN address by default; if one is enabled for this interface, browsers discard DVinyl's Secure cookies there and sign-in does not stick.
 
 DVinyl makes outbound requests to the metadata services that have keys (and to the keyless ones: Open Library, iTunes covers, ScreenScraper, the trading-card databases), and to GitHub once a day if an admin turns on its update check, which is off by default.
 
