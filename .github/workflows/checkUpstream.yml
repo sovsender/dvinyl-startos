@@ -43,7 +43,7 @@ jobs:
 
           body="DVinyl [$latest](https://github.com/Kyonew/DVinyl/releases/tag/v$latest) is out. This package is on $packaged.
 
-          Check that a \`jvmilazz0/kavita\` image for it exists, then follow [UPDATING.md]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/master/UPDATING.md)."
+          Check that the \`ghcr.io/kyonew/dvinyl:$latest\` image exists for amd64 and arm64, then follow [UPDATING.md]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/master/UPDATING.md)."
 
           url=$(gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$body")
           echo "Opened $url"
