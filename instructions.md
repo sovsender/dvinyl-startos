@@ -13,7 +13,7 @@
 3. On the setup page, paste the token and choose your username, email and password. This account is the administrator.
 4. To look things up in Discogs, TMDB, IGDB, Rebrickable, Hardcover or BoardGameGeek, get a free key from each service you want and enter it in **Metadata API Keys**. Saving restarts DVinyl.
 
-Without any keys you can already add books (from Open Library), retro and arcade games (from ScreenScraper), and trading cards, and add anything by hand.
+Without any keys you can already add books (from Open Library), retro and arcade games (from ScreenScraper), and trading cards, and add anything by hand. The 3D game boxes show the original printed artwork only if you enter your free ScreenScraper account in **Metadata API Keys**; without it, they are made from the cover.
 
 ## Using DVinyl
 

@@ -46,7 +46,7 @@ export const inputSpec = InputSpec.of({
   screenscraperUser: key(
     i18n('ScreenScraper Username'),
     i18n(
-      'Retro, arcade and MS-DOS games work without an account. Your own free account on https://www.screenscraper.fr raises the daily lookup quota.',
+      'Retro, arcade and MS-DOS games work without an account. Your own free account on https://www.screenscraper.fr raises the daily lookup quota and is needed for the original artwork on 3D game boxes.',
     ),
     false,
   ),

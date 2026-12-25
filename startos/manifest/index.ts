@@ -15,7 +15,7 @@ export const manifest = setupManifest({
     dvinyl: {
       source: {
         dockerTag:
-          'ghcr.io/kyonew/dvinyl:4.0.1@sha256:759c852c8fba6a46048492f6a12755a2392decac2caf2ec43594c0b337abc638',
+          'ghcr.io/kyonew/dvinyl:4.1.0@sha256:36fa52899534eadb32eec61cf44d60768b560f18997c9d92f33de6f454455b6a',
       },
       arch: ['x86_64', 'aarch64'],
     },

@@ -41,7 +41,7 @@ The package runs upstream's published image unmodified, pinned by tag and digest
 | Entrypoint    | Upstream default (`node --import tsx app.ts`) |
 | Subcontainer  | `dvinyl-sub`, running the one daemon `primary` |
 
-The official image carries DVinyl's own ScreenScraper developer credentials, so ScreenScraper lookups work with no key of the user's.
+The official image carries DVinyl's own ScreenScraper developer credentials, so ScreenScraper lookups work with no key of the user's. The prints of the 3D game boxes are the exception: DVinyl fetches them in the background only with the user's ScreenScraper member account, and otherwise builds each box from the game's cover.
 
 ## Volume and Data Layout
 
@@ -115,7 +115,7 @@ Both volumes are copied wholesale (`ofVolumes`). The SQLite database is copied a
 2. Push notifications are not configured: the package sets neither `PUBLIC_URL` nor `PUSH_CONTACT`.
 3. Sign-in works only over HTTPS addresses (see [Network Access and Interfaces](#network-access-and-interfaces)).
 4. Code plugins (a folder dropped into `/app/plugins`) cannot be added, because that path is part of the image. No-code plugins from the in-app editor work.
-5. OIDC single sign-on, `BASE_URL` and `BACKUP_DIR` are not exposed; scheduled backups go to the default folder or one chosen inside the container on DVinyl's Instance page.
+5. OIDC single sign-on, `BASE_URL`, `TMDB_MAX_CAST` and `BACKUP_DIR` are not exposed; films import DVinyl's default of 10 cast members, and scheduled backups go to the default folder or one chosen inside the container on DVinyl's Instance page.
 6. Upgrading a DVinyl 3.x (MongoDB) install is not supported by the package; move the data with DVinyl's own export and import.
 
 ---

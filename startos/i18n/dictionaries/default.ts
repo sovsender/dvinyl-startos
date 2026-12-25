@@ -32,7 +32,7 @@ const dict = {
   'Twitch Client Secret': 19,
   'From the same Twitch application, click New Secret and copy it.': 20,
   'ScreenScraper Username': 21,
-  'Retro, arcade and MS-DOS games work without an account. Your own free account on https://www.screenscraper.fr raises the daily lookup quota.': 22,
+  'Retro, arcade and MS-DOS games work without an account. Your own free account on https://www.screenscraper.fr raises the daily lookup quota and is needed for the original artwork on 3D game boxes.': 22,
   'ScreenScraper Password': 23,
   'The password of that screenscraper.fr account.': 24,
   'Rebrickable API Key': 25,
